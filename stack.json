@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "2847cbf1060684a899d2fd96b704f820da47fc42",
-  "head": "3bd7daeddc59fd08d13d13738ff8a5da617a20af",
+  "prev": "4b07645c5858de05f5a75ae753b68df64bf1e02e",
+  "head": "02db232ab33a07d1c5da9284a9026cab5c65bcf9",
   "applied": [
     "gitignore",
     "cmakewarn",
@@ -9,7 +9,8 @@
     "nosystem",
     "gccbug-newxx",
     "symlink",
-    "eigen"
+    "eigen",
+    "rversion"
   ],
   "unapplied": [],
   "hidden": [],
@@ -34,6 +35,9 @@
     },
     "eigen": {
       "oid": "3bd7daeddc59fd08d13d13738ff8a5da617a20af"
+    },
+    "rversion": {
+      "oid": "02db232ab33a07d1c5da9284a9026cab5c65bcf9"
     }
   }
 }
