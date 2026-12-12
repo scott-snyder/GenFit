@@ -1,0 +1,6 @@
+Bottom: 40ca7954d8c79d3ccd4ee6cc0ad511c0887e15db
+Top:    40ca7954d8c79d3ccd4ee6cc0ad511c0887e15db
+Author: sss <sss@karma>
+Date:   2026-12-12 17:07:01 -0500
+
+Fix reading of Eigen version for newer versions.
