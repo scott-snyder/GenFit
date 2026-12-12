@@ -1,11 +1,12 @@
 {
   "version": 5,
-  "prev": "5f4f0ab5066220cd8039e1394f4166c8b22509bd",
-  "head": "fd7f56dfe62e4f76683ffed95f2441fe150c4fc0",
-  "applied": [],
-  "unapplied": [
+  "prev": "94b927b0b19fcada013e28cfc095ab54d2d7ecfb",
+  "head": "6a42f83ea5e6c2f263769f2ede271f2829145f08",
+  "applied": [
     "gitignore",
-    "cmakewarn",
+    "cmakewarn"
+  ],
+  "unapplied": [
     "warn",
     "nosystem",
     "gccbug-newxx",
@@ -14,10 +15,10 @@
   "hidden": [],
   "patches": {
     "gitignore": {
-      "oid": "65cb2d7ad34154d2c862a48ad4b3b577abf643e4"
+      "oid": "9278ea774516838f29c5dc5d74a11eccd428862f"
     },
     "cmakewarn": {
-      "oid": "d85f95fa759dc6b82700f06d5bb23a666bbd89a1"
+      "oid": "6a42f83ea5e6c2f263769f2ede271f2829145f08"
     },
     "warn": {
       "oid": "5dba3420de9c87b774ab37c249700784a81144e6"
