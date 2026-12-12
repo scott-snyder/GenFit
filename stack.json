@@ -1,13 +1,13 @@
 {
   "version": 5,
-  "prev": "94b927b0b19fcada013e28cfc095ab54d2d7ecfb",
-  "head": "6a42f83ea5e6c2f263769f2ede271f2829145f08",
+  "prev": "6941b563290ec1191b4c1cc94181c608f9706d1a",
+  "head": "d83a278ac9d1952abf1d7b97ae5578c202e7665c",
   "applied": [
     "gitignore",
-    "cmakewarn"
+    "cmakewarn",
+    "warn"
   ],
   "unapplied": [
-    "warn",
     "nosystem",
     "gccbug-newxx",
     "symlink"
@@ -21,7 +21,7 @@
       "oid": "6a42f83ea5e6c2f263769f2ede271f2829145f08"
     },
     "warn": {
-      "oid": "5dba3420de9c87b774ab37c249700784a81144e6"
+      "oid": "d83a278ac9d1952abf1d7b97ae5578c202e7665c"
     },
     "nosystem": {
       "oid": "868867be84ffc98283cc06a2625862309de47b41"
