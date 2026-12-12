@@ -10,7 +10,7 @@
 
 #include <Tools.h>
 
-#include <RVersion.h>
+#include <ROOT/RVersion.hxx>
 #include <TDecompChol.h>
 #include <TMatrixD.h>
 #include <TMatrixDSym.h>
