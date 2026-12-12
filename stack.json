@@ -1,8 +1,9 @@
 {
   "version": 5,
-  "prev": "eac344d41a956353c9023c25a403f80517de8435",
-  "head": "be4ece6776e29aca84bb7dbd8f955c375b77967e",
-  "applied": [
+  "prev": "b06a5def55fc6a25c18cc8aab13bca33cac8a593",
+  "head": "68fcb85b046257411b66431352958d9b1ba80466",
+  "applied": [],
+  "unapplied": [
     "gitignore",
     "cmakewarn",
     "warn",
@@ -10,26 +11,25 @@
     "gccbug-newxx",
     "symlink"
   ],
-  "unapplied": [],
   "hidden": [],
   "patches": {
+    "gitignore": {
+      "oid": "65cb2d7ad34154d2c862a48ad4b3b577abf643e4"
+    },
     "cmakewarn": {
       "oid": "d85f95fa759dc6b82700f06d5bb23a666bbd89a1"
     },
-    "gccbug-newxx": {
-      "oid": "107b4751beb96b67f7965eb444b2ca8d5acf54af"
-    },
-    "gitignore": {
-      "oid": "65cb2d7ad34154d2c862a48ad4b3b577abf643e4"
+    "warn": {
+      "oid": "5dba3420de9c87b774ab37c249700784a81144e6"
     },
     "nosystem": {
       "oid": "868867be84ffc98283cc06a2625862309de47b41"
     },
+    "gccbug-newxx": {
+      "oid": "107b4751beb96b67f7965eb444b2ca8d5acf54af"
+    },
     "symlink": {
       "oid": "be4ece6776e29aca84bb7dbd8f955c375b77967e"
-    },
-    "warn": {
-      "oid": "5dba3420de9c87b774ab37c249700784a81144e6"
     }
   }
 }
