@@ -1,0 +1,6 @@
+Bottom: ba061c55f6654e18fff3c73fd345874c36b7bd0e
+Top:    ba061c55f6654e18fff3c73fd345874c36b7bd0e
+Author: sss <sss@karma>
+Date:   2026-12-14 12:35:05 -0500
+
+Suppress maybe-uninitialized warning with gcc17.
