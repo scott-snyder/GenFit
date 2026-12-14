@@ -44,7 +44,14 @@
 #include "TMatrixDSymEigen.h"
 #endif
 
+#if __GNUC__ >= 17
+# pragma GCC diagnostic push
+# pragma GCC diagnostic ignored "-Wmaybe-uninitialized"
+#endif
 #include "Eigen/Dense"
+#if __GNUC__ >= 17
+# pragma GCC diagnostic pop
+#endif
 
 namespace gbl {
 
